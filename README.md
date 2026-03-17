@@ -19,7 +19,7 @@ A task management app built with React as part of my frontend learning journey.
 - Progress bar that turns green when all tasks are completed
 - Confetti celebration when all tasks are done
 - Live date and time display
-- Tasks saved in localStorage — persists after page refresh
+- Tasks saved in localStorage - persists after page refresh
 
 ## Built With
 - React
