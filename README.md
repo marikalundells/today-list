@@ -3,7 +3,7 @@
 A task management app built with React as part of my frontend learning journey.
 
 ## Live Demo
-[View on Netlify](#) — replace with your link after deploy
+[View on Netlify](https://creative-strudel-2a5401.netlify.app)
 
 ## Screenshots
 
